@@ -1,0 +1,8 @@
+{
+  "name": "Vajra Villas",
+  "description": "339 independent G+2 luxury villas in 267 & 300 sq. yds by Vajra Builders & Developers at Ganapur, Hyderabad.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

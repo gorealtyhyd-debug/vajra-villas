@@ -1,0 +1,28 @@
+# Vajra Villas
+
+> Vajra Villas by Vajra Builders & Developers is a gated community of 339 independent G+2 triplex luxury villas spread across 50+ acres with private elevators, home theatres, and twin clubhouses at Ganapur, Hyderabad, Telangana, India.
+
+## Key facts
+- Developer: Vajra Builders & Developers
+- Location: Ganapur, Hyderabad, Telangana, India
+- Total land: 50+ acres
+- Total villas: 339 independent G+2 triplex villas with private lift, home theatre, and landscaped terraces
+- Plot sizes: 267 sq. yds (178 villas, 60' × 40') and 300 sq. yds (161 villas, 67'6" × 40') — East and West facing
+- Built-up area: 4,200 sft (267 sq. yds) and 4,875 sft (300 sq. yds)
+- Roads & Access: Dual grand entries (Entry 1 & Entry 2), 60'0" wide central boulevard, 40'0" wide internal avenues
+- Clubhouses: Club House 1 (with overhead connecting bridge) & Stepped Club House 2 in the central park
+
+## Villa configurations
+| Plot (sq. yds) | Facing | Plot size (ft) | Ground (sft) | First (sft) | Second (sft) | Total Slab Area (sft) |
+|---|---|---|---|---|---|---|
+| 267 | East | 60' × 40' | 1,455 | 1,455 | 1,290 | 4,200 |
+| 267 | West | 60' × 40' | 1,455 | 1,455 | 1,290 | 4,200 |
+| 300 | East | 67'6" × 40' | 1,681 | 1,681 | 1,513 | 4,875 |
+| 300 | West | 67'6" × 40' | 1,681 | 1,681 | 1,513 | 4,875 |
+
+## Clubhouse amenities
+Two Clubhouses, Over-Head Sky Bridge, Stepped Clubhouse & Park, Swimming Pool, Kids’ Pool, Banquet Halls (2), Reception & Pre-function Hall, Banquet Dining, Café & Juice Bar, Grocery Store, Gym, Yoga Room, Activity Room, Indoor Games, Indoor Badminton, Pilates & Fitness Studio, Gentlemen’s Room, Salon & Spa, Lounge, Guest Rooms.
+
+## Links
+- Website: https://vajravillas.com
+- Sitemap: https://vajravillas.com/sitemap.xml
